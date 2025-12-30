@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  height: 100vh;
+  position: relative;
+}
+
+#target {
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  cursor: pointer;
+}
